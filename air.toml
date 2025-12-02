@@ -1,0 +1,8 @@
+root = "."
+tmp_dir = "tmp" #temporary directory where air will store
+[build]
+bin = "main"
+cmd - "go build -o {{.Output}} {{.Input}}"
+exclude = ["temp/*" , "client/*"]
+include = ["**/*.go"]
+ignore = ["tmp /*"]
